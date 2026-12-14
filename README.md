@@ -25,6 +25,8 @@ node plugins/dsh-session-cleanup/scripts/check-manifest.mjs --plugin-dir plugins
 
 ## Install
 
+> New machine? Follow the step-by-step **[INSTALL.md](./INSTALL.md)** (Chinese).
+
 Do **not** copy a plugin folder into the DSH profile by hand. Install it through DSH's plugin manager so the profile gets a `link:` dependency and the bundle is activated:
 
 Ask an agent in DSH:
