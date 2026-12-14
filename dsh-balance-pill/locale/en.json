@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Balance pill",
+    "description": "Shows the DeepSeek account balance next to the token usage stats under the composer"
+  },
+  "balance-pill": {
+    "label": "Balance",
+    "loading": "Loading balance…",
+    "unavailable": "Balance unavailable",
+    "notSignedIn": "Not signed in",
+    "refreshHint": "Click to refresh the balance",
+    "bonus": "Bonus"
+  }
+}

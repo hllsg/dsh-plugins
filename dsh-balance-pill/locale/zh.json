@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "余额显示",
+    "description": "在聊天输入框下方的用量统计旁显示 DeepSeek 账户余额"
+  },
+  "balance-pill": {
+    "label": "余额",
+    "loading": "余额读取中…",
+    "unavailable": "余额不可用",
+    "notSignedIn": "未登录账号",
+    "refreshHint": "点击刷新余额",
+    "bonus": "赠金"
+  }
+}

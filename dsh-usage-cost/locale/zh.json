@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "本轮费用",
+    "description": "在每轮对话的用量统计旁显示该轮用量的估算费用金额"
+  },
+  "usage-cost": {
+    "estimate": "本轮费用估算",
+    "input": "未命中输入",
+    "cacheHit": "缓存命中",
+    "output": "输出",
+    "count": "本轮 token",
+    "tierFlash": "Flash",
+    "tierPro": "Pro",
+    "peak": "高峰价",
+    "offpeak": "空闲价",
+    "note": "按 DeepSeek 官方价目估算，实际以账单为准"
+  }
+}

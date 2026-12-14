@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "永久删除对话",
+    "description": "在每个对话的菜单里增加「永久删除」，把对话从磁盘彻底删除，而不只是归档。"
+  },
+  "session-cleanup": {
+    "menu": "永久删除…",
+    "confirmTitle": "确定永久删除这个对话？",
+    "confirmBody": "该对话及其全部消息将从磁盘删除。与归档不同，此操作无法撤销。",
+    "confirmOk": "永久删除",
+    "confirmCancel": "取消",
+    "deleting": "正在删除…",
+    "deleted": "对话已删除",
+    "failed": "删除对话失败",
+    "currentBlocked": "不能永久删除你当前正在查看的对话。"
+  }
+}

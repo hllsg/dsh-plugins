@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Permanently delete conversations",
+    "description": "Adds a Permanently delete action to each conversation menu so a conversation can be removed from disk instead of only archived."
+  },
+  "session-cleanup": {
+    "menu": "Permanently delete…",
+    "confirmTitle": "Permanently delete this conversation?",
+    "confirmBody": "This conversation and all of its messages will be deleted from disk. Unlike archiving, this cannot be undone.",
+    "confirmOk": "Delete permanently",
+    "confirmCancel": "Cancel",
+    "deleting": "Deleting…",
+    "deleted": "Conversation deleted",
+    "failed": "Could not delete the conversation",
+    "currentBlocked": "You cannot permanently delete the conversation you are currently viewing."
+  }
+}

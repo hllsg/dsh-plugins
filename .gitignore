@@ -1,0 +1,7 @@
+node_modules/
+.pnpm-store/
+.recon/
+*.log
+*.local.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "Turn cost",
+    "description": "Shows the estimated cost of each turn next to its token usage in DSH chat"
+  },
+  "usage-cost": {
+    "estimate": "Estimated turn cost",
+    "input": "Uncached input",
+    "cacheHit": "Cache hit",
+    "output": "Output",
+    "count": "Turn tokens",
+    "tierFlash": "Flash",
+    "tierPro": "Pro",
+    "peak": "peak price",
+    "offpeak": "off-peak price",
+    "note": "Estimated from DeepSeek list prices; the invoice is authoritative"
+  }
+}
